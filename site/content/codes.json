@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-06 07:31 UTC",
+ "scanned": "2026-12-06 20:30 UTC",
  "sources_checked": [
   "PocketGamer",
   "lastasylumplague",
@@ -17,7 +17,8 @@
    "first_seen": "2026-12-03",
    "last_active": "2026-12-06",
    "active_sources": [
-    "LDShop"
+    "LDShop",
+    "PocketGamer"
    ],
    "expired_sources": [],
    "rewards": ""
@@ -28,6 +29,7 @@
    "first_seen": "2026-11-26",
    "last_active": "2026-12-06",
    "active_sources": [
+    "PocketGamer",
     "UCNGame"
    ],
    "expired_sources": [],
