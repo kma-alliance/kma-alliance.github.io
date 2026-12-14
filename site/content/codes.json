@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-13 21:34 UTC",
+ "scanned": "2026-12-14 14:03 UTC",
  "sources_checked": [
   "PocketGamer",
   "lastasylumplague",
@@ -12,10 +12,21 @@
  "confident": true,
  "codes": [
   {
+   "code": "LAPSRDEC12",
+   "status": "active",
+   "first_seen": "2026-12-14",
+   "last_active": "2026-12-14",
+   "active_sources": [
+    "lastasylumplague"
+   ],
+   "expired_sources": [],
+   "rewards": ""
+  },
+  {
    "code": "LAPGSTAR26",
    "status": "active",
    "first_seen": "2026-12-03",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "LDShop",
     "PocketGamer",
@@ -28,7 +39,7 @@
    "code": "LATHX26",
    "status": "active",
    "first_seen": "2026-11-26",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "PocketGamer",
     "UCNGame"
@@ -40,7 +51,7 @@
    "code": "LAKIND26",
    "status": "active",
    "first_seen": "2026-11-13",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -51,7 +62,7 @@
    "code": "LA350K6CN",
    "status": "active",
    "first_seen": "2026-11-04",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "lastasylumplague"
@@ -63,7 +74,7 @@
    "code": "LAAS777",
    "status": "active",
    "first_seen": "2026-11-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "lastasylumplague"
    ],
@@ -74,7 +85,7 @@
    "code": "LACAFE26",
    "status": "active",
    "first_seen": "2026-11-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "lastasylumplague"
    ],
@@ -85,7 +96,7 @@
    "code": "LAPJAP777",
    "status": "active",
    "first_seen": "2026-11-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "lastasylumplague"
    ],
@@ -96,7 +107,7 @@
    "code": "LAPKOR777",
    "status": "active",
    "first_seen": "2026-11-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "lastasylumplague"
    ],
@@ -107,7 +118,7 @@
    "code": "LAHAL26",
    "status": "active",
    "first_seen": "2026-10-31",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -118,7 +129,7 @@
    "code": "LAGRAN26",
    "status": "active",
    "first_seen": "2026-10-16",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -129,7 +140,7 @@
    "code": "LAMAU26",
    "status": "active",
    "first_seen": "2026-09-25",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -140,7 +151,7 @@
    "code": "LAOKT26",
    "status": "active",
    "first_seen": "2026-09-20",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -151,7 +162,7 @@
    "code": "LAKR10K6L",
    "status": "active",
    "first_seen": "2026-09-12",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "wiki-last-asylum"
    ],
@@ -162,7 +173,7 @@
    "code": "LAU15CHG",
    "status": "active",
    "first_seen": "2026-09-12",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "wiki-last-asylum"
    ],
@@ -173,7 +184,7 @@
    "code": "LA30W7F2M",
    "status": "active",
    "first_seen": "2026-09-09",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "lastasylumguide",
@@ -186,7 +197,7 @@
    "code": "LAKR15K9A",
    "status": "active",
    "first_seen": "2026-09-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "wiki-last-asylum"
@@ -198,7 +209,7 @@
    "code": "LAWTD16F",
    "status": "active",
    "first_seen": "2026-09-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -209,7 +220,7 @@
    "code": "twlap666",
    "status": "active",
    "first_seen": "2026-09-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "wiki-last-asylum"
@@ -221,7 +232,7 @@
    "code": "twlap888",
    "status": "active",
    "first_seen": "2026-09-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "wiki-last-asylum"
@@ -233,7 +244,7 @@
    "code": "LADOG26",
    "status": "active",
    "first_seen": "2026-08-27",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "lastasylumguide",
@@ -246,7 +257,7 @@
    "code": "LA15WPN4D",
    "status": "active",
    "first_seen": "2026-08-25",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "LDShop",
     "UCNGame",
@@ -259,7 +270,7 @@
    "code": "LA20WBZ9",
    "status": "active",
    "first_seen": "2026-08-25",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "LDShop",
     "UCNGame",
@@ -272,7 +283,7 @@
    "code": "LA25W8CM",
    "status": "active",
    "first_seen": "2026-08-25",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "wiki-last-asylum"
@@ -284,7 +295,7 @@
    "code": "LAQIXI26",
    "status": "active",
    "first_seen": "2026-08-20",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame",
     "wiki-last-asylum"
@@ -296,7 +307,7 @@
    "code": "LA1OW9F7X",
    "status": "active",
    "first_seen": "2026-08-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "LDShop",
     "PocketGamer",
@@ -310,7 +321,7 @@
    "code": "LADCEX1223",
    "status": "active",
    "first_seen": "2026-08-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "LDShop",
     "PocketGamer",
@@ -325,7 +336,7 @@
    "code": "LA26ALLY",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -336,7 +347,7 @@
    "code": "LA26FOOL",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "PocketGamer",
     "UCNGame",
@@ -349,7 +360,7 @@
    "code": "LA26LOVE",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -360,7 +371,7 @@
    "code": "LA26PLAY",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -371,7 +382,7 @@
    "code": "LABOR26",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "PocketGamer",
     "UCNGame",
@@ -384,7 +395,7 @@
    "code": "LADAD26",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "LDShop",
     "UCNGame"
@@ -396,7 +407,7 @@
    "code": "LAEGG26",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "PocketGamer",
     "UCNGame",
@@ -409,7 +420,7 @@
    "code": "LAVD26",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "PocketGamer",
     "UCNGame",
@@ -422,7 +433,7 @@
    "code": "LAXMAS25",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -433,7 +444,7 @@
    "code": "LAiOSLA",
    "status": "active",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "PocketGamer",
     "UCNGame",
@@ -446,7 +457,7 @@
    "code": "26CHOCO",
    "status": "disputed",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
@@ -459,7 +470,7 @@
    "code": "LANY2026",
    "status": "disputed",
    "first_seen": "2026-06-01",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-14",
    "active_sources": [
     "UCNGame"
    ],
